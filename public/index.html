@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Go UMKM — Temukan, Pesan, dan Dukung UMKM Kuliner</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand"><span class="brand-logo">G</span> Go UMKM</div>
+    <div id="topbar-user"></div>
+  </header>
+  <main id="view"></main>
+  <nav id="bottomnav">
+    <button data-nav="beranda"><span>🏠</span>Beranda</button>
+    <button data-nav="kuliner"><span>📍</span>Kuliner</button>
+    <button data-nav="pesanan"><span>🧾</span>Pesanan</button>
+    <button data-nav="keranjang"><span>🛒</span>Keranjang<em id="cart-badge" class="badge hidden">0</em></button>
+    <button data-nav="akun"><span>👤</span>Akun</button>
+  </nav>
+</div>
+<div id="toast" class="hidden"></div>
+<script src="/app.js"></script>
+</body>
+</html>

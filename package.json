@@ -1,0 +1,1 @@
+{"description":"Go UMKM - platform pemesanan online ambil sendiri (self-pickup) dan informasi kawasan kuliner UMKM Kabupaten Tangerang","engines":{"node":">=22.5"},"license":"MIT","main":"server.js","name":"go-umkm-web","scripts":{"dev":"node --watch server.js","start":"node server.js"},"version":"1.0.0"}
